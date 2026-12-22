@@ -1,0 +1,5 @@
+2026-08-01T15:00:42+08:00 edge-a %LINK-3-UPDOWN: Interface Gi0/1, changed state to up
+2026-08-01T07:00:00Z edge-a %LINK-3-UPDOWN: Interface Gi0/1, changed state to down
+2026-08-01T07:00:02Z edge-a Interface Gi0/1 is down
+2026-08-01T07:00:07Z edge-b Interface Gi0/1 is down
+2026-08-01T07:01:00Z edge-b Interface Gi0/2 is up
